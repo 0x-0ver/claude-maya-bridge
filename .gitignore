@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Secrets and local config
+.env
+*.key
+token
+claude_desktop_config.json*
+
+# Logs
+*.log
+install_log.txt
+
+# Maya
+*.swatches
+*.mayaSwatches
+incrementalSave/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
